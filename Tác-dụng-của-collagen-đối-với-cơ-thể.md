@@ -37,13 +37,13 @@ Vì bạn hiểu collagen tốt hơn một chút, nên chúng ta nên tìm đế
 
 Lợi ích biểu hiện của Collagen, theo khoa học
 
-# 1: BẢO VỆ BẮC VÀ ALZHEIMER
+# 1: BẢO VỆ CƠ THỂ CHỐNG LẠI CÁC NGUY CƠ TIM MẠCH
 
 Một loại collagen (được gọi là collagen IV) có thể giữ cho sự khởi đầu của bệnh Alzheimer. Trong một cuộc điều tra, collagen IV đảm bảo rằng các tế bào não chống lại các protein amyloid-beta - được chấp nhận là một trong những lý do gây bệnh Alzheimer [*]. Amyloid-beta ám chỉ đến loại ăn mòn amino liên kết với nhau, tạo thành một mảng bám thường xuyên được tìm thấy trên não của bệnh nhân Alzheimer [*].
 
 Bằng cách mở rộng việc nhập viện collagen, bạn có thể tạo ra một loại bảo đảm cho cerebrum của bạn chiến đấu với một protein amyloid-beta tương tự tấn công các tế bào thần kinh và gây ra bệnh Alzheimer. Trước khi kiểm tra này, các nhà nghiên cứu biết làm thế nào collagen, dây chằng và cơ bắp được đan xen, tuy nhiên họ không biết các tế bào thần kinh trong tâm trí cũng là một nguồn cung cấp giàu collagen IV [*].
 
-# 2: PHÒNG NGỪA VÀ TRỢ GIÚP ĐIỀU TRỊ
+# 2: PHÒNG NGỪA VÀ TRỢ GIÚP ĐIỀU TRỊ NÁM DA
 
 Collagen có thể giúp giảm cholesterol và chống lại bệnh mạch vành. Trong một cuộc điều tra, các thành viên được cho collagen hai lần mỗi ngày trong nửa năm để kiểm tra xem liệu nó có tránh được sự phát triển của mảng bám trong các khóa học của họ hay không.
 
@@ -55,7 +55,7 @@ Collagen chống lại và điều trị sự phát triển của mảng bám tr
 
 Một sự phát triển của mảng bám là điều ngăn chặn các khóa học của bạn, giữ cho máu không được truyền trực tiếp đến các cơ quan khác nhau. Collagen có thể giúp giữ cho sự phát triển này trong tĩnh mạch của bạn, đảm bảo chống lại cơn đau tim và đột quỵ [*].
 
-# 3: HEAL LEAKY GUT SYNDROME
+# 3: CÓ KHẢ NĂNG CHỮA BỆNH GUT
 
 Tình trạng rối loạn đường ruột nặng (hoặc IBS) và rối loạn đường ruột bị hỏng là hai điều kiện đau đớn khi dạ dày liên quan đến đường tiêu hóa và niêm mạc dạ dày kết thúc vui mừng và làm phiền. IBS có thể được kích hoạt bằng áp lực, ít hơn thói quen ăn uống sao, thuốc theo toa bác sĩ, dư thừa rượu và cách sống không hoạt động. Các chất bổ sung và các chất gây chết người bị "tràn" một lần nữa vào hệ thống tuần hoàn thay vì bị xử lý.
 
@@ -63,7 +63,7 @@ Tình trạng rối loạn đường ruột nặng (hoặc IBS) và rối loạn
 
 Xương nước ép, hoặc, nói cách khác là nguồn gốc của collagen, là nổi bật trong số các phương pháp thường xuyên khác để điều trị ruột bị lỗi. Các nghiên cứu cho thấy bệnh nhân với IBS đã cố gắng thấp cho collagen IV [*]. Chứng khoán chứa collagen sinh học, hàm ý cơ thể bạn có thể nhanh chóng sử dụng protein này và các loại vitamin, khoáng chất và các axit amin thiết yếu (các ô vuông của protein) đi kèm với nó. Bất kể bạn không trải qua những ảnh hưởng xấu của các biểu hiện IBS, collagen là một sự tăng cường tuyệt vời để đảm bảo an toàn cho đường ruột.
 
-# 4: EASE CÔNG VÀ SƠN KNEE
+# 4: COLLAGEN GIÚP PHỤC HỒI LÀN DA
 
 Bạn không nên là một đối thủ cạnh tranh để gặp phải đau đớn chung. Bất kể hoạt động của bạn có giữ cho bạn bị ràng buộc vào khu vực làm việc của bạn hoặc bạn đang đứng trên đôi chân của bạn trong suốt cả ngày, đau khổ chung là một cái gì đó mà có thể đi lên bây giờ và một lần nữa. Một vài người nhạy cảm với điểm mà thậm chí khí hậu lạnh là đủ để củng cố các khớp xương của họ.
 
@@ -73,7 +73,7 @@ Kết quả đã chứng minh rằng collagen làm giảm bớt sự đau đớn
 
 Trong một cuộc kiểm tra khác, các nhà nghiên cứu đã thử nghiệm để cảm nhận một chất bổ sung collagen sẽ ảnh hưởng đến sự đau đầu gối như thế nào (đặc biệt là đau xương khớp). Sau 180 ngày, các thành viên có điểm số thấp hơn trên bản ghi xương khớp và ít đau đớn, cứng rắn và trở ngại vật lý, tăng cường khả năng của cơ thể để chữa lành [*].
 
-# 5: LẠI BACK PAIN
+# 5: PHÙ HỢP CHO MỌI LỨA TUỔI
 
 Những người bị đau lưng có thể phát hiện sự giảm bớt bằng cách lấy collagen. Một cuộc kiểm tra đã cho 1.200 mg collagen hàng ngày (hoặc điều trị giả) cho 200 người. Tất cả các thành viên đã vượt quá 50 tuổi và đã bị hành hạ ở lưng trên hoặc dưới [*].
 
@@ -89,7 +89,7 @@ Trong một cuộc kiểm tra liên tục, các nhà nghiên cứu cần phải 
 
 Đây là một phát hiện quan trọng cần lưu ý: Các nhà nghiên cứu tìm thấy những điều chỉnh trong da của các thành viên chỉ khi collagen thủy phân được tiêu thụ [*]. Tại sao? Tại thời điểm loại collagen này được tiêu hóa, nó sẽ nhanh chóng tiêu thụ bởi ruột của bạn và được gửi trực tiếp đến các khớp và da của bạn thông qua đường cao tốc là hệ thống tuần hoàn của bạn.
 
-# 7: SAY GOODBYE ĐẾN BRITTLE, BROKEN NAILS
+# 7: SAY GOODBYE ĐẾN NÁM DA VỚI COLLAGEN
 
 Không có nhiều thứ đáng thất vọng như móng bị gãy hay bị sứt mẻ. Trong trường hợp bạn đang vội vàng mà không có một kỷ lục móng tay, bạn đang để lại với một lưỡi dao sắc cho một ngón tay mà bạn liên tục trở ngại và cắt giảm mọi thứ.
 
