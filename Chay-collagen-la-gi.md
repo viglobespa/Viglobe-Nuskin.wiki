@@ -21,3 +21,13 @@ Chúng ta không thể biết được những ưu điểm có được là do n
 ### Nó sẽ được khuyến khích cho bạn để có Collagen?
 
 Sự kết nối giữa collagen và phúc lợi chung là đầy hứa hẹn, nhưng chưa đủ thông qua nghiên cứu để đưa ra một phiếu bầu "có" riêng biệt vào lúc này. Bạn có thể tìm thấy nhiều lợi thế hơn bằng cách đảm bảo rằng bạn đang nhận được các biện pháp bổ sung quan trọng hàng ngày, ví dụ như protein, Vitamin A, C và D và canxi. Về cơ hội mà bạn cố gắng tăng cường, mở rộng 2,5 g collagen bổ sung hoặc ít hơn mỗi ngày tạo ra một ấn tượng được che chở với êm dịu không có triệu chứng, nhưng kiểm tra với chuyên gia của bạn đầu tiên. Tương tự như vậy, nhớ lại rằng bổ sung [collagen](https://github.com/viglobespa/Viglobe-Nuskin/wiki/Tat-ca-moi-thu-ve-collagen-la-gi) là một loại tăng cường chế độ ăn uống ngụ ý rằng nó có ít hướng FDA đối với phúc lợi, đầy đủ, và khả năng tồn tại.
+
+Viglobe
+
+Địa chỉ: 208 Nguyễn Hữu Cảnh, Phường 22, Bình Thạnh, Hồ Chí Minh
+
+Điện thoại: 090 144 21 34
+
+Founder: Quang Vu
+
+slogan: The best solution for you
