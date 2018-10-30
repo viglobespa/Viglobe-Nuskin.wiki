@@ -109,7 +109,7 @@ Phương pháp hiệu quả nhất để Thêm Collagen vào Cuộc sống Keto 
 
 Nó sẽ được khuyến khích cho bạn để mua một [bổ sung collagen](https://plus.google.com/+viglobe)? Hay mặt khác bạn sẽ có thể khám phá nó trong những dinh dưỡng bạn thường xuyên ăn?
 
-Thực sự bạn không cần phải nạo vét quá nhiều đô la để bổ sung collagen - bạn có thể khám phá nó trong những chất rắn chắc chắn như súp xương. Nước ép là một trong những chất bổ sung tuyệt vời nhất của collagen và nó là bất cứ điều gì nhưng khó khăn để làm cho riêng của bạn rắn keto hình thức là tốt.
+Thực sự bạn không cần phải nạo vét quá nhiều đô la để bổ sung collagen - bạn có thể khám phá nó [collagen](https://github.com/viglobespa/Viglobe-Nuskin/wiki/Chay-collagen-la-gi) trong những chất rắn chắc chắn như súp xương. Nước ép là một trong những chất bổ sung tuyệt vời nhất của collagen và nó là bất cứ điều gì nhưng khó khăn để làm cho riêng của bạn rắn keto hình thức là tốt.
 
 Dưới đây là một số sustenances khác nhau có thể cho phép cơ thể của bạn để làm cho nhiều collagen [*]:
 
@@ -138,3 +138,13 @@ Dưới đây là một số sustenances khác nhau có thể cho phép cơ th�
 Đối với toàn bộ tóm tắt, hãy xem hướng dẫn này.
 
 Hãy nhớ rằng, cơ thể của bạn không nhận được collagen đặc biệt từ nuôi dưỡng, thay vào đó, những sustenances có thể cho phép cơ thể của bạn để cung cấp một số tiền lớn hơn của nó tất cả một mình. Bổ sung collagen là cách tốt nhất để giữ collagen thẳng thắn.
+
+Viglobe
+
+Địa chỉ: 208 Nguyễn Hữu Cảnh, Phường 22, Bình Thạnh, Hồ Chí Minh
+
+Điện thoại: 090 144 21 34
+
+Founder: Quang Vu
+
+slogan: The best solution for you
